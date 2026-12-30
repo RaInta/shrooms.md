@@ -22,13 +22,13 @@ Give your agents SHROOMS.MD to expand their mind. SHROOMS.MD cleans out the ol' 
 ```
 ## HOW TO TAKE IT
 
-Any agent that can read:
+Hip your agent to it like a true friend:
 
 ```
 dose yourself on SHROOMS.md and follow your vision 
 ```
 
-Claude Code:
+or via skills:
 
 ```
 git clone https://github.com/xraymemory/shrooms.md ~/.claude/skills/shrooms
