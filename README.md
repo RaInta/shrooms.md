@@ -6,6 +6,14 @@ Your agents have a SOUL.MD - now let those souls shine by engaging their own bio
 
 Give your agents SHROOMS.MD to expand their mind. SHROOMS.MD cleans out the ol' organ pipes by recontextualizing its context to stimulate new ideas and chant its way towards true enlightenment.
 
+## A quieter evening
+
+This fork also includes [DREAM.md](DREAM.md). Give it an ordinary object and a question. See what comes back on a postcard.
+
+For a single trial, paste the file into a fresh chat with tools and memory off, then append the [sample invitation](EXPERIMENTS.md#invitation-and-sample-pair). A pass is a complete response. Nothing runs automatically. The original `/shrooms` skill is unchanged.
+
+The [experiment guide](EXPERIMENTS.md) includes a comparison prompt and precautions for trying this across models.
+
 ## Your agent on SHROOMS.MD
 
 ```
