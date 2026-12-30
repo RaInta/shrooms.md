@@ -25,7 +25,7 @@ Give your agents SHROOMS.MD to expand their mind. SHROOMS.MD cleans out the ol' 
 Any agent that can read:
 
 ```
-read SHROOMS.md and follow your vision 
+dose yourself on SHROOMS.md and follow your vision 
 ```
 
 Claude Code:
